@@ -1,14 +1,3 @@
----
-title: "BWA Framework"
-description: "Philosophy index for Building With AI — what to implement, distinct from skill workflows and agent rules."
-date: "2026-10-05"
-last_updated: "2026-10-05"
-author: "Lead Systems Architect"
-category: "guide"
-status: "active"
-tags: ["bwa", "framework", "philosophy"]
----
-
 # BWA Framework
 
 > **Purpose**: BWA (Building With AI) philosophy — the what to implement when building software, design, video/image-gen with AI. Workflows live in the BWA skill. Coding rules live in the BWA agent system.
